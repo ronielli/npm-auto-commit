@@ -31,7 +31,7 @@ export async function fetchCommitAndTag(
   };
 
   const OPENAI_API_KEY = opts?.apiKey ?? process.env.OPENAI_API_KEY;
-  const MODEL = opts?.model ?? 'gpt-5-mini';
+  const MODEL = opts?.model ?? 'gpt-6.1-terra';
   const ENDPOINT =
     opts?.endpoint ?? 'https://api.openai.com/v1/chat/completions';
   const TIMEOUT_MS = Math.max(1000, opts?.timeoutMs ?? 30_000);
